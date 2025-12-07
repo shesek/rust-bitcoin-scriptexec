@@ -46,12 +46,12 @@ pub fn parse_opcode(s: &str) -> Result<Opcode, ()> {
         // Match both with and without OP_ prefix for all other opcodes
         s => {
             let opcode_name = if s.starts_with("OP_") {
-                s
+                s.to_string()
             } else {
-                &format!("OP_{}", s)
+                format!("OP_{}", s)
             };
 
-            match opcode_name {
+            match opcode_name.as_str() {
                 // PUSHBYTES variants
                 "OP_PUSHBYTES_0" => Ok(OP_PUSHBYTES_0),
                 "OP_PUSHBYTES_1" => Ok(OP_PUSHBYTES_1),
