@@ -131,7 +131,7 @@ pub fn parse_opcode(s: &str) -> Result<Opcode, ()> {
                 "PUSHBYTES_75" => Ok(OP_PUSHBYTES_75),
 
                 // Regular opcodes
-                "_PUSHDATA1" => Ok(OP_PUSHDATA1),
+                "PUSHDATA1" => Ok(OP_PUSHDATA1),
                 "PUSHDATA2" => Ok(OP_PUSHDATA2),
                 "PUSHDATA4" => Ok(OP_PUSHDATA4),
                 "PUSHNUM_NEG1" => Ok(OP_PUSHNUM_NEG1),
